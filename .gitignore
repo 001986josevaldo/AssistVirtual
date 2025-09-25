@@ -1,0 +1,18 @@
+# PDFs
+*.pdf
+
+# Bytecode do Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Cache de TTS
+tts_cache/
+**/tts_cache/
+
+# Pasta específica em utils (inclui possível grafia)
+utils/__pycache__/
+utils/__pytche__/
+
+modules/__pytche__/
